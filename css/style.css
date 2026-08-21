@@ -1,0 +1,101 @@
+:root {
+  --bg: #05060a;
+  --fg: #e8e9f0;
+  --muted: #8a8fa3;
+  --accent: #7c6cff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  display: block;
+}
+
+.overlay {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding: 1.25rem 2rem;
+  pointer-events: none;
+}
+
+.overlay a,
+.overlay .brand {
+  pointer-events: auto;
+}
+
+.top {
+  top: 0;
+  justify-content: space-between;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  color: var(--fg);
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--accent);
+}
+
+.center {
+  top: 50%;
+  transform: translateY(-50%);
+  flex-direction: column;
+  gap: 0.75rem;
+  text-align: center;
+  mix-blend-mode: screen;
+}
+
+.center h1 {
+  font-size: clamp(1.8rem, 5vw, 3.5rem);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+.center p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.bottom {
+  bottom: 0;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+}
