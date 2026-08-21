@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit — An Interactive 3D Experience</title>
+  <meta name="description" content="An interactive 3D website built with Three.js" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="overlay top">
+    <span class="brand">◉ ORBIT</span>
+    <nav>
+      <a href="#" data-shape="torusknot">Knot</a>
+      <a href="#" data-shape="icosahedron">Crystal</a>
+      <a href="#" data-shape="torus">Ring</a>
+    </nav>
+  </header>
+
+  <main class="overlay center">
+    <h1>Explore the third dimension</h1>
+    <p>Drag to orbit · Scroll to zoom · Click the shape to change its color</p>
+  </main>
+
+  <footer class="overlay bottom">
+    <span>Built with Three.js</span>
+    <span id="fps"></span>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
